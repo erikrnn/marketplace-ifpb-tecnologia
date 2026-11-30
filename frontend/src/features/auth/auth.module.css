@@ -4,31 +4,36 @@
     justify-content: center;
     align-items: center;
     padding: 32px 16px;
-    background: var(--cor-fundo-suave);
+    background:
+        radial-gradient(
+            ellipse 60% 45% at 50% 0%,
+            var(--cor-menta-suave),
+            transparent 70%
+        ),
+        var(--cor-fundo);
 }
 
 .cartao {
     width: 100%;
     max-width: 460px;
-    padding: 32px;
-    background: var(--cor-fundo);
-    border: 1px solid var(--cor-borda);
-    border-radius: 12px;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06);
+    padding: 40px 36px 32px;
+    background: var(--cor-fundo-suave);
+    border-radius: 22px;
+    box-shadow: var(--sombra-cartao);
 }
 
 .cabecalho {
     text-align: center;
-    margin-bottom: 24px;
+    margin-bottom: 28px;
 }
 
 .marca {
     display: inline-block;
-    padding: 6px 12px;
-    margin-bottom: 12px;
-    color: var(--cor-primaria-escura);
-    background: rgba(47, 158, 65, 0.1);
-    border-radius: var(--raio);
+    padding: 6px 14px;
+    margin-bottom: 16px;
+    color: var(--cor-floresta);
+    background: var(--cor-menta);
+    border-radius: 999px;
     font-size: 13px;
     font-weight: 700;
 }
@@ -36,14 +41,16 @@
 .cabecalho h1 {
     margin: 0 0 8px;
     color: var(--cor-texto);
-    font-size: 26px;
-    line-height: 1.3;
+    font-size: 36px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
 }
 
 .cabecalho p {
     margin: 0;
     color: var(--cor-texto-suave);
-    font-size: 14px;
+    font-size: 15px;
 }
 
 .formulario {
@@ -55,7 +62,7 @@
 .botao {
     width: 100%;
     margin-top: 8px;
-    min-height: 44px;
+    min-height: 48px;
 }
 
 .erro {
@@ -74,15 +81,15 @@
 .rodape {
     margin-top: 24px;
     padding-top: 20px;
-    border-top: 1px solid var(--cor-borda);
+    border-top: 1px solid var(--cor-borda-forte);
     color: var(--cor-texto-suave);
     text-align: center;
     font-size: 14px;
 }
 
 .rodape a {
-    color: var(--cor-primaria-escura);
-    font-weight: 600;
+    color: var(--cor-floresta);
+    font-weight: 700;
     text-decoration: none;
 }
 
@@ -96,10 +103,10 @@
     }
 
     .cartao {
-        padding: 24px 20px;
+        padding: 28px 20px 24px;
     }
 
     .cabecalho h1 {
-        font-size: 23px;
+        font-size: 30px;
     }
 }
