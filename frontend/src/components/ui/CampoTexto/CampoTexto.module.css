@@ -1,7 +1,7 @@
 .campo {
     display: flex;
     flex-direction: column;
-    gap: var(--espaco-1);
+    gap: 6px;
 }
 
 .rotulo {
@@ -10,17 +10,22 @@
 }
 
 .entrada {
-    padding: var(--espaco-2) var(--espaco-3);
-    border: 1px solid var(--cor-borda);
+    padding: 11px var(--espaco-3);
+    border: 1px solid var(--cor-borda-forte);
     border-radius: var(--raio);
     font: inherit;
     color: inherit;
     background: var(--cor-fundo);
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.entrada::placeholder {
+    color: #8a958e;
 }
 
 .entrada:focus-visible {
     outline: none;
-    border-color: var(--cor-primaria);
+    border-color: var(--cor-floresta);
     box-shadow: var(--sombra-foco);
 }
 

@@ -5,8 +5,8 @@
     justify-content: center;
     overflow: hidden;
     border-radius: 50%;
-    background: var(--cor-primaria);
-    color: #fff;
+    background: var(--cor-menta);
+    color: var(--cor-floresta);
     font-weight: 700;
 }
 

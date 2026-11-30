@@ -1,20 +1,20 @@
 .selo {
     display: inline-block;
-    padding: 2px var(--espaco-2);
+    padding: 3px 10px;
     border-radius: 999px;
     font-size: 0.75rem;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.5;
 }
 
 .neutro {
-    background: #e4e7eb;
-    color: #3e4c59;
+    background: #ebeeeb;
+    color: #36413b;
 }
 
 .sucesso {
-    background: #d6f0da;
-    color: #1b5e2b;
+    background: var(--cor-menta);
+    color: var(--cor-floresta);
 }
 
 .aviso {
@@ -23,6 +23,6 @@
 }
 
 .info {
-    background: #d9e8fb;
+    background: #dcebf7;
     color: #1d4d8f;
 }

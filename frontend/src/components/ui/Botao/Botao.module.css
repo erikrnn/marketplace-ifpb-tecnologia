@@ -3,13 +3,15 @@
     align-items: center;
     justify-content: center;
     gap: var(--espaco-2);
-    padding: var(--espaco-2) var(--espaco-4);
+    padding: 10px 18px;
     border: 1px solid transparent;
     border-radius: var(--raio);
     font: inherit;
+    font-size: 0.95rem;
     font-weight: 600;
+    letter-spacing: -0.01em;
     cursor: pointer;
-    transition: background-color 0.15s, border-color 0.15s;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
 }
 
 .botao:focus-visible {
@@ -18,27 +20,28 @@
 }
 
 .botao:disabled {
-    opacity: 0.6;
+    opacity: 0.55;
     cursor: not-allowed;
 }
 
 .primario {
-    background: var(--cor-primaria);
+    background: var(--cor-floresta);
     color: #fff;
 }
 
 .primario:hover:not(:disabled) {
-    background: var(--cor-primaria-escura);
+    background: var(--cor-floresta-2);
 }
 
 .secundario {
     background: var(--cor-fundo);
     color: var(--cor-texto);
-    border-color: var(--cor-borda);
+    border-color: var(--cor-borda-forte);
 }
 
 .secundario:hover:not(:disabled) {
     background: var(--cor-fundo-suave);
+    border-color: var(--cor-floresta);
 }
 
 .perigo {
