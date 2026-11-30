@@ -1,16 +1,17 @@
 .pagina {
   box-sizing: border-box;
   width: 100%;
-  max-width: 1200px;
+  max-width: 1240px;
   margin: 0 auto;
-  padding: 24px;
+  padding: 32px 24px 64px;
 }
 
 .voltar {
   display: inline-block;
   margin-bottom: 24px;
-  color: #2563eb;
+  color: var(--cor-floresta);
   font-size: 14px;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -22,7 +23,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
-  gap: 32px;
+  gap: 40px;
 }
 
 .fotografias {
@@ -37,36 +38,42 @@
 }
 
 .categoria {
-  color: #64748b;
+  color: var(--cor-texto-suave);
   font-size: 14px;
+  font-weight: 500;
 }
 
 .titulo {
   margin: 0;
-  color: #1e293b;
-  font-size: 28px;
-  font-weight: 600;
+  color: var(--cor-texto);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
   overflow-wrap: anywhere;
 }
 
 .estado {
   align-self: flex-start;
-  padding: 5px 10px;
-  border: 1px solid #cbd5e1;
-  border-radius: 4px;
-  background-color: #f1f5f9;
-  color: #334155;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: var(--cor-menta);
+  color: var(--cor-floresta);
   font-size: 13px;
+  font-weight: 700;
 }
 
 .preco {
-  color: #1e293b;
-  font-size: 32px;
+  color: var(--cor-texto);
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 .doacao {
-  color: #15803d;
-  font-size: 28px;
+  color: #1c7a3a;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 .dados {
@@ -74,44 +81,45 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin: 0;
-  padding: 16px 0;
-  border-top: 1px solid #e2e8f0;
-  border-bottom: 1px solid #e2e8f0;
+  padding: 20px;
+  border-radius: var(--raio-cartao);
+  background-color: var(--cor-fundo-suave);
 }
 
 .dados dt {
-  margin-bottom: 6px;
-  color: #64748b;
+  margin-bottom: 4px;
+  color: var(--cor-texto-suave);
   font-size: 13px;
 }
 
 .dados dd {
   margin: 0;
-  color: #334155;
-  font-size: 14px;
+  color: var(--cor-texto);
+  font-size: 15px;
+  font-weight: 600;
   overflow-wrap: anywhere;
 }
 
 .descricao h2,
 .anunciante h2 {
   margin: 0 0 12px;
-  color: #1e293b;
-  font-size: 18px;
+  color: var(--cor-texto);
+  font-size: 20px;
 }
 
 .descricao p {
   margin: 0;
-  color: #475569;
-  font-size: 15px;
-  line-height: 1.6;
+  color: #3d4842;
+  font-size: 16px;
+  line-height: 1.65;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
 
 .anunciante {
-  padding: 16px;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-cartao);
 }
 
 .perfil {
@@ -136,24 +144,26 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #e2e8f0;
-  color: #334155;
+  background-color: var(--cor-menta);
+  color: var(--cor-floresta);
   font-size: 22px;
+  font-weight: 700;
 }
 
 .perfil strong {
-  color: #1e293b;
+  color: var(--cor-texto);
 }
 
 .perfil p {
-  margin: 5px 0;
-  color: #64748b;
+  margin: 4px 0;
+  color: var(--cor-texto-suave);
   font-size: 13px;
 }
 
 .linkPerfil {
-  color: #2563eb;
+  color: var(--cor-floresta);
   font-size: 14px;
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -169,49 +179,45 @@
 
 .acoes button {
   flex: 1;
-  min-height: 44px;
+  min-height: 46px;
   padding: 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-  background-color: #f1f5f9;
-  color: #64748b;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background-color: var(--cor-fundo-suave);
+  color: var(--cor-texto-suave);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   cursor: not-allowed;
 }
 
 .aviso {
   margin: 0;
-  color: #64748b;
+  color: var(--cor-texto-suave);
   font-size: 13px;
 }
 
 .mensagem {
   padding: 32px;
   text-align: center;
-  color: #64748b;
+  color: var(--cor-texto-suave);
 }
 
 .erro {
   padding: 16px;
-  border: 1px solid #fecaca;
-  border-radius: 6px;
-  background-color: #fef2f2;
-  color: #b91c1c;
+  border: 1px solid #f3c4c4;
+  border-radius: var(--raio);
+  background-color: #fdf1f1;
+  color: #a32020;
 }
 
 @media (max-width: 768px) {
   .pagina {
-    padding: 16px;
+    padding: 24px 16px 48px;
   }
 
   .layout {
     grid-template-columns: 1fr;
     gap: 24px;
-  }
-
-  .titulo {
-    font-size: 24px;
   }
 }
 

@@ -2,9 +2,9 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  margin-top: 24px;
-  padding: 16px 0;
-  border-top: 1px solid #e2e8f0;
+  margin-top: 32px;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--cor-borda);
 }
 
 .informacoes {
@@ -18,7 +18,7 @@
 .informacoes p {
   margin: 0;
   font-size: 14px;
-  color: #64748b;
+  color: var(--cor-texto-suave);
 }
 
 .tamanho {
@@ -26,15 +26,15 @@
   align-items: center;
   gap: 10px;
   font-size: 14px;
-  color: #475569;
+  color: var(--cor-texto-suave);
 }
 
 .tamanho select {
   padding: 8px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio);
   background-color: #ffffff;
-  color: #334155;
+  color: var(--cor-texto);
   font: inherit;
 }
 
@@ -47,37 +47,39 @@
 }
 
 .navegacao button {
-  min-width: 38px;
-  min-height: 38px;
-  padding: 8px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio);
   background-color: #ffffff;
-  color: #334155;
+  color: var(--cor-texto);
   font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
 }
 
 .navegacao button:hover:not(:disabled) {
-  border-color: #2563eb;
-  background-color: #eff6ff;
+  border-color: var(--cor-floresta);
+  background-color: var(--cor-menta-suave);
 }
 
 .navegacao button:disabled {
-  opacity: 0.5;
+  opacity: 0.45;
   cursor: not-allowed;
 }
 
 .navegacao .paginaAtiva,
 .navegacao .paginaAtiva:hover {
-  border-color: #2563eb;
-  background-color: #2563eb;
+  border-color: var(--cor-floresta);
+  background-color: var(--cor-floresta);
   color: #ffffff;
 }
 
 .navegacao button:focus-visible,
 .tamanho select:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 3px solid var(--cor-destaque);
   outline-offset: 3px;
 }
 
@@ -88,7 +90,7 @@
 }
 
 .reticencias {
-  color: #64748b;
+  color: var(--cor-texto-suave);
 }
 
 @media (max-width: 600px) {

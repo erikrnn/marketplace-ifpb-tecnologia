@@ -1,23 +1,20 @@
 .formulario {
-  padding: 20px;
-  margin-bottom: 24px;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  background-color: #ffffff;
+  padding: 24px;
+  margin-bottom: 32px;
+  border-radius: var(--raio-cartao);
+  background-color: var(--cor-fundo-suave);
+  box-shadow: var(--sombra-cartao);
 }
 
 .titulo {
   margin: 0 0 16px;
-  font-size: 18px;
-  color: #1e293b;
+  font-size: 20px;
+  color: var(--cor-texto);
 }
 
 .campos {
   display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(170px, 1fr)
-  );
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
   gap: 16px;
 }
 
@@ -27,27 +24,29 @@
   gap: 6px;
   min-width: 0;
   font-size: 14px;
-  font-weight: 500;
-  color: #334155;
+  font-weight: 600;
+  color: var(--cor-texto);
 }
 
 .campo input,
 .campo select {
   box-sizing: border-box;
   width: 100%;
-  min-height: 40px;
-  padding: 10px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio);
   background-color: #ffffff;
-  color: #1e293b;
+  color: var(--cor-texto);
   font: inherit;
+  font-weight: 400;
 }
 
 .campo input:focus,
 .campo select:focus {
-  outline: 2px solid #2563eb;
-  outline-offset: 1px;
+  outline: none;
+  border-color: var(--cor-floresta);
+  box-shadow: var(--sombra-foco);
 }
 
 .acoes {
@@ -59,46 +58,52 @@
 
 .aplicar,
 .limpar {
-  padding: 10px 18px;
-  border-radius: 6px;
+  padding: 11px 22px;
+  border-radius: var(--raio);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
 }
 
 .aplicar {
-  border: 1px solid #2563eb;
-  background-color: #2563eb;
+  border: 1px solid var(--cor-floresta);
+  background-color: var(--cor-floresta);
   color: #ffffff;
 }
 
 .aplicar:hover {
-  background-color: #1d4ed8;
+  background-color: var(--cor-floresta-2);
 }
 
 .limpar {
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--cor-borda-forte);
   background-color: #ffffff;
-  color: #475569;
+  color: var(--cor-texto);
 }
 
 .limpar:hover {
-  background-color: #f1f5f9;
+  border-color: var(--cor-floresta);
+  background-color: var(--cor-fundo-suave);
 }
 
 .aplicar:focus-visible,
 .limpar:focus-visible {
-  outline: 2px solid #2563eb;
+  outline: 3px solid var(--cor-destaque);
   outline-offset: 3px;
 }
 
 .erro {
   margin: 12px 0 0;
   font-size: 14px;
-  color: #b91c1c;
+  color: #a32020;
 }
 
 @media (max-width: 600px) {
+  .formulario {
+    padding: 18px;
+  }
+
   .campos {
     grid-template-columns: 1fr;
   }
