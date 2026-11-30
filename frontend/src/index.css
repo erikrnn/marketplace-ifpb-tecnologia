@@ -1,12 +1,21 @@
 :root {
-  /* Cores */
-  --cor-primaria: #2f9e41;
-  --cor-primaria-escura: #25803a;
-  --cor-texto: #1f2933;
-  --cor-texto-suave: #52606d;
-  --cor-borda: #cbd2d9;
+  /* Paleta — verde-floresta + menta */
+  --cor-floresta: #0e2b1e;
+  --cor-floresta-2: #17402d;
+  --cor-menta: #c9f1c3;
+  --cor-menta-forte: #b2e8aa;
+  --cor-menta-suave: #e8f7e5;
+  --cor-destaque: #4ccd6b;
+
+  /* Cores semânticas (nomes já usados pelo projeto) */
+  --cor-primaria: var(--cor-floresta);
+  --cor-primaria-escura: #081c13;
+  --cor-texto: #111815;
+  --cor-texto-suave: #5b6760;
+  --cor-borda: #e2e6e2;
+  --cor-borda-forte: #cdd4ce;
   --cor-fundo: #ffffff;
-  --cor-fundo-suave: #f5f7fa;
+  --cor-fundo-suave: #f4f5f3;
   --cor-perigo: #c62828;
   --cor-perigo-escura: #a32020;
 
@@ -16,10 +25,18 @@
   --espaco-3: 12px;
   --espaco-4: 16px;
   --espaco-6: 24px;
+  --espaco-8: 32px;
 
   /* Forma */
-  --raio: 6px;
-  --sombra-foco: 0 0 0 3px rgba(47, 158, 65, 0.35);
+  --raio: 10px;
+  --raio-cartao: 18px;
+  --sombra-cartao:
+    0 1px 2px rgba(14, 43, 30, 0.04),
+    0 14px 32px -16px rgba(14, 43, 30, 0.22);
+  --sombra-foco: 0 0 0 3px rgba(76, 205, 107, 0.45);
+
+  /* Tipografia */
+  --fonte: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 *,
@@ -30,8 +47,41 @@
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  line-height: 1.5;
+  font-family: var(--fonte);
+  line-height: 1.55;
   color: var(--cor-texto);
   background: var(--cor-fundo);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+h1 {
+  font-weight: 500;
+}
+
+h2,
+h3 {
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
